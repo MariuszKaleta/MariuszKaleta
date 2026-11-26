@@ -1,6 +1,4 @@
 - 👋 Hi, I’m @MariuszKaleta
-- 👀 I’m interested in stock markets, geopolitics and blacksmithing.
-- 🌱 I’m currently learning "Quantum informatics"
 - 💞️ I’m looking to collaborate on project connected with industry.
 - Author of :
 - https://plctianetlibrary.bmgk.tech/ framework for writing PLC code in C# and
